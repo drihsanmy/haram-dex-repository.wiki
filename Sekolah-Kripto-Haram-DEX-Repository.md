@@ -6,6 +6,12 @@ Contact us via twitter at https://twitter.com/mysekolahkripto
 # What is this?
 This is NOT a halal Crypto DEX screener. Rather, this is a list of haram Crypto Asset & Decentralized technology that a Muslim can use as a reference and avoid.
 
+# How to access?
+Here https://docs.google.com/spreadsheets/d/109r7U9LAZehFMKCy0C2M_OAPOXZC-5bDil8egcE0wNM/edit?usp=sharing
+
+# How to contribute?
+Via our google form https://forms.gle/NkFLJEvUTpBatfbc6
+
 # What is its function?
 - As a plain file it serves as a reference for Muslim Crypto Asset users who would like to avoid Crypto Asset that falls under the Haram category. 
 - We also will contribute this list to Defillama to be added to their halal DEX screener as a set of custom filter.
