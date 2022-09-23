@@ -25,7 +25,8 @@ E.g : a FUN token may be name as FUN.e on an X chain and thus being missed out f
 - If a chain, project or token is purely of haram basis (e.g. pure Riba like Aave), we will list it in the Haram list.
 - If there is a mix of halal & haram, We will not list the project. Rather, we will list the specific haram component (e.g. apeswap-lending).
 - However, if the haram component is in excess, we will list it (e.g. Pancakeswap)
-
+- Lending with 0% interest is not listed.
+- As of now, CDP stablecoins (and generally all algorithmic stablecoins) will not be listed as there is a need for Algorithmic Stablecoin for Freedom of humanity. However, a token to token analysis will be done to improve our findings.
 
 # Disclaimer
 THIS IS A COMMUNITY PROJECT AND IT IS NOT PERFECT. THE LIST IS PROVIDED AS IS WITH NO GUARANTEE OF ACCURACY. PLEASE READ YOUR ISTIAZAH & BASMALLAH BEFORE USING IT. WE DO IT AS A FORM OF FARDHU KIFAYAH DUE TO LACK OF RESOURCES IN THIS FIELD.
