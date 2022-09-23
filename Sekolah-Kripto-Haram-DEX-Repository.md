@@ -19,6 +19,14 @@ Haram list is categorize by Haram by reason, Haram by chain, Haram by Platform &
 E.g : a FUN token may be name as FUN.e on an X chain and thus being missed out from the filter process.
 - This list is made by the community and not by accredited Muslim scholars. We are looking forward and open to contribution by Islamic Finance, Fiqh & Fatwa experts.
 
+# Principles  
+- Alquran ,Hadith, and Ijmak Ulama will be our guide in creating this list
+-This list is dynamic and decision may change based on circumstances
+- If a chain, project or token is purely of haram basis (e.g. pure Riba like Aave), we will list it in the Haram list.
+- If there is a mix of halal & haram, We will not list the project. Rather, we will list the specific haram component (e.g. apeswap-lending).
+- However, if the haram component is in excess, we will list it (e.g. Pancakeswap)
+
+
 # Disclaimer
 THIS IS A COMMUNITY PROJECT AND IT IS NOT PERFECT. THE LIST IS PROVIDED AS IS WITH NO GUARANTEE OF ACCURACY. PLEASE READ YOUR ISTIAZAH & BASMALLAH BEFORE USING IT. WE DO IT AS A FORM OF FARDHU KIFAYAH DUE TO LACK OF RESOURCES IN THIS FIELD.
 Contributions are always welcome.
